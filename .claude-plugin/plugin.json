@@ -1,0 +1,9 @@
+{
+  "name": "dev-blog-outline",
+  "version": "0.1.0",
+  "description": "개발 경험을 기술 블로그 글로 만들 때 핵심 메시지, 글 유형, 섹션별 개요를 먼저 잡는 스킬",
+  "author": {
+    "name": "pipi-shortstocking"
+  },
+  "license": "MIT"
+}
