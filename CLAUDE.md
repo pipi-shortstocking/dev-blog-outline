@@ -1,5 +1,6 @@
 # 운영 메모
 
+- 작업을 시작하면 STATUS.md를 먼저 읽는다. 이정표(발행, Issue 반영, 새 글 시작)를 지나면 STATUS.md를 고치고 커밋을 제안한다.
 - 지금은 실사용 단계다. 글을 발행하기 전에는 SKILL.md를 수정하지 않는다.
 - 쓰다가 불편한 점은 바로 고치지 말고 GitHub Issue로 남긴다.
 - 개인 설정은 references/personal-config.md에 있고, 이 파일은 커밋하지 않는다.
