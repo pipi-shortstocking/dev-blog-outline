@@ -12,5 +12,5 @@
 git clone https://github.com/limleesol/stop-slop-ko.git ~/.claude/skills/stop-slop-ko
 ```
 
-- 없어도 dev-blog-outline은 동작합니다. 개인 설정의 기본 문체 규칙만 적용됩니다.
+- 없어도 dev-blog-outline은 동작합니다. 다만 AI 문체를 따로 걸러 주는 규칙은 없으니, 피하고 싶은 표현이 있으면 개인 설정(`personal-config.md`)에 적어 두세요.
 - stop-slop-ko는 새 글을 쓸 때 초안 작성과 최종 교정을 별도 호출로 나눕니다. 호출이 늘어나지 않도록, 언제 쓸지는 개인 설정(`personal-config.md`)에서 정합니다.
