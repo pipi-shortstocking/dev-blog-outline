@@ -28,4 +28,4 @@
 | 피드백 항목별 상태(반영, 관찰 중, 닫음) | GitHub Issue #1 |
 | 글 개요·초안·사실 수정 기록 | `~/Desktop/blog-drafts/` (private 저장소 pipi-shortstocking/blog-drafts) |
 | 1편 재료(읽기 전용, 시크릿 파일은 읽지 않음) | `~/Desktop/Dasii/Backend/` |
-| 포트폴리오용 정리(사람이 읽는 스냅샷, 규칙의 원본 아님) | `~/Desktop/portfolio/dev_blog_outline_summary.html` |
+| 포트폴리오용 정리(사람이 읽는 스냅샷, 규칙의 원본 아님) | `~/Desktop/portfolio/dev-blog-outline/dev_blog_outline_summary.html` |
